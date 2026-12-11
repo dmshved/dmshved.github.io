@@ -79,3 +79,22 @@ deliver a high-security and scalable authentication system.
 - **Databases:** PostgreSQL | MySQL
 - **Architecture & Practices:** REST APIs | MVC | Clean Architecture | Automation
 - **Operating Systems:** Linux (Arch) | Windows
+
+---
+
+### **Certifications**
+
+<div class="project-header" style="display: flex; align-items: center; gap: 12px;">
+    <img
+        class="project-header__icon"
+        src="images/hackerrank-logo.png"
+        alt="Gourmania"
+        style="width: 33px; height: 33px; object-fit: contain;"
+    >
+
+    <div class="project-header__content">
+        <div class="project-header__title" style="font-size: 19px;">
+            <a href="https://www.hackerrank.com/certificates/baa75776c41f">C# (Basic)<a>
+        </div>
+    </div>
+</div>
