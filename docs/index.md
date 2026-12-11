@@ -94,7 +94,7 @@ deliver a high-security and scalable authentication system.
 
     <div class="project-header__content">
         <div class="project-header__title" style="font-size: 19px;">
-            <a href="https://www.hackerrank.com/certificates/baa75776c41f">C# (Basic)<a>
+            <a href="https://www.hackerrank.com/certificates/baa75776c41f">HackerRank C# (Basic)<a>
         </div>
     </div>
 </div>
