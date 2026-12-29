@@ -37,7 +37,6 @@ scalable code. You can mostly find me by the smell of coffee, working on my lapt
   <div class="project-header__content">
     <div class="project-header__title" style="font-size: 19px"><a href="https://github.com/dmshved/bookrest">BookRest</a> - Backend Developer</div>
     <div class="project-header__meta">
-      March 2026 - (in development)
       <strong>Tech Stack:</strong> C# | ASP.NET Core | PostgreSQL
     </div>
   </div>
@@ -58,7 +57,6 @@ deliver a high-security and scalable authentication system.
   <div class="project-header__content">
     <div class="project-header__title" style="font-size: 19px"><a href="https://github.com/dmshved/Gourmania">Gourmania</a> - Fullstack Developer</div>
     <div class="project-header__meta">
-      January 2025 - December 2025
       <strong>Tech Stack</strong> PHP | Laravel | Livewire | MySQL
     </div>
   </div>
